@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.5;
+    text-align: center;
+    background: rgb(231, 204, 208);
+    color: rgb(7, 18, 18);
+}
+
+.pic img{
+width: 15%;
+margin: 0 auto;
+border-radius: 50;
+}
+footer{
+    background: lightsalmon;
+    width:100%;
+}
+.remarks button{
+    padding: 10px;
+    margin: 15px;
+    color: gray(120,31,31);
+    border-radius: 30px;
+    border: none;
+    background: rgb(50, 120, 170);
+    width: 50%;
+    font-size: larger;
+}
+.remarks button:hover{
+    background: beige;
+    color:antiquewhite;
+    cursor: pointer;
+}
+.logo{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background:rgb(215, 210, 210);
+}
+.logo a{
+    margin-top: 40px;
+    font-size: larger;
+    text-decoration: none;
+    background: transparent;
+    color: black;
+}
+.logo img{
+    width: 20%;
+    border-radius: 30px;
+    
+}
+ video{
+    width: 70%;
+border-radius: 40px;
+}
+.info{
+    padding: 40px;
+    font-size:x-large;
+    margin: auto;
+}
+.mission{
+    width: 100%;
+    background: rgb(89, 94, 78);
+}
+.goals{
+    width: 100%;
+}
+.purpose{
+    width: 100%;
+    padding: 40px;
+    font-size: x-large;
+}
+.input{
+    width: 60%;
+    padding: 8px;
+    margin:10px 10px;
+    border-radius: 20px;
+    border: 1px solid black;
+}
